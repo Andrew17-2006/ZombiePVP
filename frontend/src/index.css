@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+img {
+  image-rendering: pixelated;
+}
+
+body {
+  margin: 0;
+  background: #0a0a0f;
+}
+
+.game-btn {
+  @apply bg-zinc-800 hover:bg-zinc-700 text-white rounded-xl shadow-lg active:scale-95 transition transform flex items-center justify-center;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.pvp-btn {
+  @apply rounded-xl shadow-lg active:scale-95 transition transform flex items-center justify-center;
+  background: linear-gradient(135deg, #7f1d1d, #dc2626);
+  border: 1px solid #f87171;
+  color: white;
+}
